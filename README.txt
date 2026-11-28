@@ -6,3 +6,5 @@ Tester : ancienne sauvegarde, démarrage, validation, récupération, pause/repr
 Audio : deux modes (renforcé et prioritaire expérimental), test de trois bips puis double bip. Commencer à volume modéré. Le mode prioritaire demande une atténuation à iOS, sans garantie. Tester Spotify et revenir au mode renforcé si interruption.
 
 V0.3.3 : réglages audio simplifiés, historique et export hebdomadaire texte.
+
+V0.4.0 — Nutrition locale, favoris, photos compressées, hydratation, bilan intégré. Configure le petit-déjeuner dans l’application (aucune donnée personnelle dans le code). Sauvegardes JSON non chiffrées, photos incluses. Restauration limitée à 100 Mo. Correctif audio expérimental, recherche de mise à jour et flèches hebdomadaires. Tester sur iPhone avant validation. Garmin non intégré.
