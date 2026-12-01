@@ -7,4 +7,4 @@ Audio : deux modes (renforcé et prioritaire expérimental), test de trois bips 
 
 V0.3.3 : réglages audio simplifiés, historique et export hebdomadaire texte.
 
-V0.4.0 — Nutrition locale, favoris, photos compressées, hydratation, bilan intégré. Configure le petit-déjeuner dans l’application (aucune donnée personnelle dans le code). Sauvegardes JSON non chiffrées, photos incluses. Restauration limitée à 100 Mo. Correctif audio expérimental, recherche de mise à jour et flèches hebdomadaires. Tester sur iPhone avant validation. Garmin non intégré.
+V0.4.1 — Nutrition locale, favoris, photos compressées, hydratation, bilan intégré. Configure le petit-déjeuner dans l’application (aucune donnée personnelle dans le code). Sauvegardes JSON non chiffrées, photos incluses. Restauration limitée à 100 Mo. Correctif audio expérimental, recherche de mise à jour et flèches hebdomadaires. Tester sur iPhone avant validation. Garmin non intégré.
