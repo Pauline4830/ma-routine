@@ -1,13 +1,21 @@
-MA ROUTINE — 0.3.3
-Mettre à jour les huit fichiers à la racine du même dépôt GitHub Pages. Exporter une sauvegarde avant mise à jour. Ne jamais déposer de programme ou sauvegarde personnelle sur GitHub.
-Les deux séances détaillées existantes (renforcement et abdos) sont reconnues à partir de leur texte exact. Les autres séances sans étapes structurées utilisent le mode libre. Les futurs programmes peuvent inclure steps (id,name,reps,seconds,rest,round,perSide). Les schémas sont indicatifs. Le son et le maintien écran sont soumis aux limitations iOS. Le chronomètre continue tant que la séance n’est pas mise en pause. Aucun transfert Garmin dans cette version.
-Tester : ancienne sauvegarde, démarrage, validation, récupération, pause/reprise, bilan, historique, export/restauration et mode avion. Les sauvegardes JSON restent non chiffrées.
+MA ROUTINE — V0.6.0
+Application personnelle hors ligne ; stockage IndexedDB local. Aucun compte, abonnement ni serveur de collecte.
 
-Audio : deux modes (renforcé et prioritaire expérimental), test de trois bips puis double bip. Commencer à volume modéré. Le mode prioritaire demande une atténuation à iOS, sans garantie. Tester Spotify et revenir au mode renforcé si interruption.
+INSTALLATION
+1. Dans la V0.5.0, exporter une sauvegarde et vérifier qu'elle se trouve bien dans Fichiers. Ne pas désinstaller l'application ni effacer les données Safari.
+2. Extraire cette archive. Remplacer les huit fichiers de l'application à la racine du même dépôt GitHub Pages. Ne jamais déposer de sauvegarde, de programme personnel, d'export Garmin ou de clé API sur GitHub.
+3. Après publication, ouvrir Ma routine en ligne, puis Réglages > Rechercher une mise à jour. Vérifier « version 0.6.0 ».
+4. Vérifier les données existantes et les fonctionnalités ; conserver la sauvegarde et la V0.5.0.
 
-V0.3.3 : réglages audio simplifiés, historique et export hebdomadaire texte.
+CHANGEMENTS
+- Chrono : trois bips courts à 3, 2 et 1 s avant la fin des exercices et récupérations chronométrés, signal final inchangé, volume et désactivation conservés. Le son reste dépendant d’iOS (tester avec Spotify, écran actif et hors ligne). Le dernier chrono ouvre le bilan, à enregistrer pour conserver les sensations.
+- Garmin : import de l'historique complet une fois, puis garmin.json du raccourci. Les anciens fichiers d'activités seuls sont également acceptés. Les trois collections restent fusionnées par identifiant ou date. Les fichiers sources restent sur l'appareil.
+- Association automatique : même date et catégorie sportive si une seule correspondance non ambiguë avec un bilan. Les liaisons manuelles sont conservées et une dissociation explicite est mémorisée. Les cas ambigus restent à associer manuellement dans Sport. Si une seule activité correspond à une séance sans bilan, une proposition apparaît dans le planning ; sa validation reste manuelle. Aucune répétition ou sensation n'est inventée.
+- Mesures : la durée Garmin liée est utilisée par défaut dans les bilans. La distance personnelle déjà renseignée est préservée ; sinon celle de Garmin est utilisée. Les corrections explicites sont prioritaires et les mesures initiales restent disponibles. « Corriger le bilan » dans Sport permet aussi de modifier les sensations, l'effort et les commentaires.
+- Historique : année, discipline, 10 activités récentes puis historique extensible. Les graphiques utilisent les mesures brutes Garmin et non les corrections personnelles. Piscine/eau libre, route/trail/tapis sont distingués selon le type Garmin ; types génériques conservés comme non précisés lorsque nécessaire.
+- Comparaisons : 2018–2020 et 12 derniers mois ; dernière séance récente comparée aux références de même discipline et de distance ou durée à ±15 %, avec D+ proche pour le trail (±25 %, minimum 50 m). Allures globales indicatives, sensibles aux pauses, au terrain et aux différences de programme ; pas un test de niveau.
+- Récupération : tendances sur 30 jours (sommeil, pas, FC repos, minutes intensives, stress). Les nouveaux indicateurs ne sont disponibles qu'après réimport d'un export Garmin les contenant. Les jours sans données restent vides. Les minutes intensives pondérées sont les minutes modérées + 2 × les minutes soutenues. Les journées incomplètement enregistrées ne sont pas assimilées à un manque d'activité.
+- Les bilans personnels, la nutrition, les photos, le planning et les réglages existants sont conservés dans le même schéma de stockage. La sauvegarde reste non chiffrée.
 
-V0.4.1 — Nutrition locale, favoris, photos compressées, hydratation, bilan intégré. Configure le petit-déjeuner dans l’application (aucune donnée personnelle dans le code). Sauvegardes JSON non chiffrées, photos incluses. Restauration limitée à 100 Mo. Correctif audio expérimental, recherche de mise à jour et flèches hebdomadaires. Tester sur iPhone avant validation. Garmin non intégré.
-
-V0.5.0 — Garmin : importer depuis Accueil, une fois garmin-historique-complet.json puis régulièrement garmin.json. La sélection du fichier reste manuelle sur iOS. Les activités sont fusionnées par identifiant, les jours par date, sans modifier les saisies personnelles. Les bilans Garmin et personnels restent distincts ; dans Sport, associer les bilans correspondant à une même séance. Ne pas additionner leurs volumes. Progrès : filtres par année et sport et comparaison des volumes 2018–2020 / 12 derniers mois. Seuls les indicateurs utiles sont stockés ; garder les exports Garmin originaux en lieu sûr. Sauvegardes Ma routine incluent les données importées. Aucun fichier Garmin personnel à publier sur GitHub.
-Chrono : suppression des trois bips de décompte, récupération finale ouvre le bilan automatiquement. Le bilan reste à enregistrer pour conserver les sensations. Mettre à jour les huit fichiers au même emplacement GitHub Pages, sans désinstaller l’application. Tester sur iPhone.
+VALIDATION
+Contrôles de syntaxe JavaScript et tests isolés de fusion, association, correction, doublons et chronomètre effectués. Tests en navigateur complet non réalisés dans l'environnement de développement ; validation sur iPhone nécessaire, notamment migration réelle, Spotify, mode avion, modification des bilans et réimport Garmin.
