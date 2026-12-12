@@ -1,10 +1,10 @@
-MA ROUTINE — V0.6.0
+MA ROUTINE — V0.6.1
 Application personnelle hors ligne ; stockage IndexedDB local. Aucun compte, abonnement ni serveur de collecte.
 
 INSTALLATION
 1. Dans la V0.5.0, exporter une sauvegarde et vérifier qu'elle se trouve bien dans Fichiers. Ne pas désinstaller l'application ni effacer les données Safari.
 2. Extraire cette archive. Remplacer les huit fichiers de l'application à la racine du même dépôt GitHub Pages. Ne jamais déposer de sauvegarde, de programme personnel, d'export Garmin ou de clé API sur GitHub.
-3. Après publication, ouvrir Ma routine en ligne, puis Réglages > Rechercher une mise à jour. Vérifier « version 0.6.0 ».
+3. Après publication, ouvrir Ma routine en ligne, puis Réglages > Rechercher une mise à jour. Vérifier « version 0.6.1 ».
 4. Vérifier les données existantes et les fonctionnalités ; conserver la sauvegarde et la V0.5.0.
 
 CHANGEMENTS
